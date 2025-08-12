@@ -1,0 +1,11 @@
+{
+    "name": "demo/php-migration",
+    "description": "Proyecto de ejemplo para migración PHP a Node.js con n8n",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {}
+}
